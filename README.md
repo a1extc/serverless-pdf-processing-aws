@@ -21,7 +21,7 @@ User → API Gateway → Lambda → S3 → Triggered Lambda → RDS
 
 This system follows an event-driven serverless architecture.
 
-See: `docs/architecture-diagram.pdf`
+See: [Diagram](docs/architecture-diagram.pdf)
 
 ---
 
@@ -86,6 +86,4 @@ POST /modify_pdf/{jobid}/move_page/{page_number}/to_page/{move_to_page_number}
 
 ## Presentation
 
-Full project walkthrough available in:
-
-`docs/project-presentation.pdf`
+Full project walkthrough [presentation](docs/project-presentation.pdf) available
